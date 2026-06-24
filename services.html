@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Services | Manor Paper Bags</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
@@ -22,7 +23,7 @@
                     <li><a href="services.html" class="active">Services</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
-                <button class="hamburger" id="hamburger">☰</button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
             </nav>
         </div>
     </header>
@@ -32,55 +33,110 @@
         <div class="container">
             <h1>Our Services</h1>
             <p>Comprehensive packaging solutions tailored to your business needs</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Services</span>
+            </div>
         </div>
     </section>
 
-    <!-- ===== SERVICES GRID ===== -->
-    <section class="services-page">
+    <!-- ===== SERVICES OVERVIEW ===== -->
+    <section class="services-overview">
         <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Offer</span>
+                <h2 class="section-title">Complete Packaging Solutions</h2>
+                <p class="section-subtitle">From design to delivery, we handle everything</p>
+            </div>
             <div class="services-grid">
                 <div class="service-card">
-                    <div class="service-icon">🖨️</div>
+                    <div class="service-icon"><i class="fas fa-print"></i></div>
                     <h3>Custom Logo Printing</h3>
                     <p>Crisp screen printing and modern flexographic printing to accurately match your brand colors onto white or brown Kraft bases.</p>
-                    <ul>
-                        <li>✓ Full-color printing</li>
-                        <li>✓ Pantone color matching</li>
-                        <li>✓ High-fidelity results</li>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Full-color printing</li>
+                        <li><i class="fas fa-check"></i> Pantone color matching</li>
+                        <li><i class="fas fa-check"></i> High-fidelity results</li>
+                        <li><i class="fas fa-check"></i> Quick turnaround</li>
                     </ul>
+                    <a href="contact.html" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
                 </div>
 
                 <div class="service-card">
-                    <div class="service-icon">🎨</div>
+                    <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
                     <h3>Bespoke Design Consultation</h3>
                     <p>In-house designers assist local startups and established brands in sizing bags, placing graphics, and selecting optimal handle materials.</p>
-                    <ul>
-                        <li>✓ Expert design guidance</li>
-                        <li>✓ Material selection</li>
-                        <li>✓ Prototype samples</li>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Expert design guidance</li>
+                        <li><i class="fas fa-check"></i> Material selection</li>
+                        <li><i class="fas fa-check"></i> Prototype samples</li>
+                        <li><i class="fas fa-check"></i> Brand consultation</li>
                     </ul>
+                    <a href="contact.html" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
                 </div>
 
                 <div class="service-card">
-                    <div class="service-icon">📦</div>
+                    <div class="service-icon"><i class="fas fa-boxes"></i></div>
                     <h3>Tiered Bulk Order System</h3>
-                    <p>Deep volume discounts tailored for massive commercial retail and hotel chains across Ethiopia.</p>
-                    <ul>
-                        <li>✓ Volume discounts</li>
-                        <li>✓ Flexible payment terms</li>
-                        <li>✓ Regular supply contracts</li>
+                    <p>Deep volume discounts tailored for massive commercial retail and hotel chains across Ethiopia with flexible payment terms.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Volume discounts</li>
+                        <li><i class="fas fa-check"></i> Flexible payment terms</li>
+                        <li><i class="fas fa-check"></i> Regular supply contracts</li>
+                        <li><i class="fas fa-check"></i> Priority production</li>
                     </ul>
+                    <a href="contact.html" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
                 </div>
 
                 <div class="service-card">
-                    <div class="service-icon">🚚</div>
+                    <div class="service-icon"><i class="fas fa-truck"></i></div>
                     <h3>Addis Ababa Delivery Fleet</h3>
-                    <p>Direct-to-door delivery logistics across major hubs including Bole, Ayat, Mexico, and Kazanchis.</p>
-                    <ul>
-                        <li>✓ Fast delivery</li>
-                        <li>✓ Reliable logistics</li>
-                        <li>✓ Track your order</li>
+                    <p>Direct-to-door delivery logistics across major hubs including Bole, Ayat, Mexico, and Kazanchis with reliable tracking.</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Fast delivery</li>
+                        <li><i class="fas fa-check"></i> Reliable logistics</li>
+                        <li><i class="fas fa-check"></i> Track your order</li>
+                        <li><i class="fas fa-check"></i> Scheduled deliveries</li>
                     </ul>
+                    <a href="contact.html" class="btn-outline">Get Started <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROCESS SECTION ===== -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">How It Works</span>
+                <h2 class="section-title">Our Simple Process</h2>
+                <p class="section-subtitle">From concept to delivery in four easy steps</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-icon"><i class="fas fa-comment"></i></div>
+                    <h3>Consultation</h3>
+                    <p>We discuss your needs, budget, and timeline</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Design</h3>
+                    <p>Our team creates the perfect design for your brand</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-icon"><i class="fas fa-industry"></i></div>
+                    <h3>Production</h3>
+                    <p>Quality manufacturing with strict quality control</p>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Delivery</h3>
+                    <p>Fast, reliable delivery to your doorstep</p>
                 </div>
             </div>
         </div>
@@ -88,30 +144,51 @@
 
     <!-- ===== FOOTER ===== -->
     <footer>
-        <div class="container footer-grid">
-            <div class="footer-about">
-                <h3>MANOR PAPER BAGS</h3>
-                <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>MANOR <span>PAPER BAGS</span></h3>
+                    <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="services.html">Custom Printing</a></li>
+                        <li><a href="services.html">Design Consultation</a></li>
+                        <li><a href="services.html">Bulk Orders</a></li>
+                        <li><a href="services.html">Delivery Fleet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Ayat Area, Addis Ababa</li>
+                        <li><i class="fas fa-phone"></i> +251 900 65 07 00</li>
+                        <li><i class="fas fa-envelope"></i> info@manorpaperbags.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8AM - 6:30PM</li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="products.html">Products</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> in Ethiopia</p>
             </div>
-            <div class="footer-contact">
-                <h4>Contact Us</h4>
-                <p>📍 Ayat Area, Addis Ababa, Ethiopia</p>
-                <p>📞 +251 900 65 07 00</p>
-                <p>📷 Instagram: @mador_pac</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
         </div>
     </footer>
 

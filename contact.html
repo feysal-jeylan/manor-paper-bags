@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Manor Paper Bags</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
@@ -22,7 +23,7 @@
                     <li><a href="services.html">Services</a></li>
                     <li><a href="contact.html" class="active">Contact</a></li>
                 </ul>
-                <button class="hamburger" id="hamburger">☰</button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
             </nav>
         </div>
     </header>
@@ -32,95 +33,114 @@
         <div class="container">
             <h1>Contact Us</h1>
             <p>Let's create something amazing for your brand</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact</span>
+            </div>
         </div>
     </section>
 
-    <!-- ===== CONTENT - FLEXBOX LAYOUT ===== -->
+    <!-- ===== CONTACT SECTION ===== -->
     <section class="contact-page">
         <div class="container">
             <div class="contact-grid">
                 <!-- Contact Form -->
-                <div class="contact-form">
-                    <h2>Send Us a Message</h2>
+                <div class="contact-form-wrapper">
+                    <div class="form-header">
+                        <span class="section-tag">Get In Touch</span>
+                        <h2>Send Us a Message</h2>
+                        <p>We'll respond within 24 hours</p>
+                    </div>
                     <form id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" placeholder="Enter your full name" required>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name"><i class="fas fa-user"></i> Full Name</label>
+                                <input type="text" id="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                                <input type="email" id="email" placeholder="Enter your email" required>
+                            </div>
                         </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" placeholder="Enter your email" required>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone"><i class="fas fa-phone"></i> Phone Number</label>
+                                <input type="tel" id="phone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject"><i class="fas fa-tag"></i> Subject</label>
+                                <select id="subject">
+                                    <option value="general">General Inquiry</option>
+                                    <option value="products">Product Information</option>
+                                    <option value="custom">Custom Printing Order</option>
+                                    <option value="bulk">Bulk Order Request</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
                         </div>
-                        
                         <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" placeholder="Enter your phone number">
+                            <label for="message"><i class="fas fa-comment"></i> Message</label>
+                            <textarea id="message" rows="5" placeholder="Tell us about your packaging needs..." required></textarea>
                         </div>
-                        
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <select id="subject">
-                                <option value="general">General Inquiry</option>
-                                <option value="products">Product Information</option>
-                                <option value="custom">Custom Printing Order</option>
-                                <option value="bulk">Bulk Order Request</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" rows="5" placeholder="Tell us about your packaging needs" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn-primary">Send Message</button>
+                        <button type="submit" class="btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
                     </form>
                     <div id="formMessage" class="form-message"></div>
                 </div>
 
                 <!-- Contact Info -->
-                <div class="contact-info">
+                <div class="contact-info-wrapper">
                     <h2>Get in Touch</h2>
+                    <p>We're here to help you find the perfect packaging solution</p>
                     
-                    <div class="info-item">
-                        <div class="info-icon">📍</div>
-                        <div>
-                            <h4>Location</h4>
-                            <p>Ayat Area, Addis Ababa, Ethiopia</p>
+                    <div class="info-card">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Ayat Area, Addis Ababa, Ethiopia</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="info-item">
-                        <div class="info-icon">📞</div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+251 900 65 07 00</p>
-                            <p>Available: Mon-Sat, 8:00 AM - 6:30 PM</p>
+                        
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+251 900 65 07 00</p>
+                                <p class="info-sub">Available: Mon-Sat, 8AM - 6:30PM</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="info-item">
-                        <div class="info-icon">📷</div>
-                        <div>
-                            <h4>Instagram</h4>
-                            <p>@mador_pac</p>
-                            <p>Check out our latest designs!</p>
+                        
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-instagram"></i></div>
+                            <div>
+                                <h4>Instagram</h4>
+                                <p>@mador_pac</p>
+                                <p class="info-sub">Check out our latest designs!</p>
+                            </div>
                         </div>
-                    </div>
-                    
-                    <div class="info-item">
-                        <div class="info-icon">📧</div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>info@manorpaperbags.com</p>
+                        
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@manorpaperbags.com</p>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="business-hours">
-                        <h4>Business Hours</h4>
-                        <p>Monday - Saturday: 8:00 AM - 6:30 PM</p>
-                        <p>Sunday: Closed</p>
+                    <div class="business-hours-card">
+                        <h4><i class="fas fa-clock"></i> Business Hours</h4>
+                        <div class="hours-grid">
+                            <div class="hour-item">
+                                <span class="day">Monday - Saturday</span>
+                                <span class="time">8:00 AM - 6:30 PM</span>
+                            </div>
+                            <div class="hour-item">
+                                <span class="day">Sunday</span>
+                                <span class="time closed">Closed</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -129,30 +149,51 @@
 
     <!-- ===== FOOTER ===== -->
     <footer>
-        <div class="container footer-grid">
-            <div class="footer-about">
-                <h3>MANOR PAPER BAGS</h3>
-                <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>MANOR <span>PAPER BAGS</span></h3>
+                    <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="services.html">Custom Printing</a></li>
+                        <li><a href="services.html">Design Consultation</a></li>
+                        <li><a href="services.html">Bulk Orders</a></li>
+                        <li><a href="services.html">Delivery Fleet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Ayat Area, Addis Ababa</li>
+                        <li><i class="fas fa-phone"></i> +251 900 65 07 00</li>
+                        <li><i class="fas fa-envelope"></i> info@manorpaperbags.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8AM - 6:30PM</li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="products.html">Products</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> in Ethiopia</p>
             </div>
-            <div class="footer-contact">
-                <h4>Contact Us</h4>
-                <p>📍 Ayat Area, Addis Ababa, Ethiopia</p>
-                <p>📞 +251 900 65 07 00</p>
-                <p>📷 Instagram: @mador_pac</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
         </div>
     </footer>
 

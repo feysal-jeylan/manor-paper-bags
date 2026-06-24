@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Products | Manor Paper Bags</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
@@ -22,7 +23,7 @@
                     <li><a href="services.html">Services</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
-                <button class="hamburger" id="hamburger">☰</button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
             </nav>
         </div>
     </header>
@@ -32,6 +33,11 @@
         <div class="container">
             <h1>Our Products</h1>
             <p>Premium paper bags crafted for elegance and durability</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Products</span>
+            </div>
         </div>
     </section>
 
@@ -40,58 +46,134 @@
         <div class="container">
             <div class="products-grid">
                 <div class="product-item">
-                    <img src="images/generated_p_bag_4.png" alt="Classic Kraft Bag">
+                    <div class="product-image-wrapper">
+                        <img src="images/generated_p_bag_4.png" alt="Classic Kraft Bag">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
                     <div class="product-info">
+                        <span class="product-category">Shopping Bags</span>
                         <h3>Classic Kraft Shopping Bag</h3>
                         <p class="product-desc">Natural brown kraft paper with twisted rope handles. Perfect for daily retail use.</p>
-                        <ul class="product-specs">
-                            <li><strong>Material:</strong> 70-150gsm Kraft Paper</li>
-                            <li><strong>Handle:</strong> Twisted Paper Rope</li>
-                            <li><strong>MOQ:</strong> 100 units (blank) / 1,000 units (custom)</li>
-                        </ul>
-                        <a href="contact.html" class="btn-outline">Get Quote</a>
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>70-150gsm</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-hand-paper"></i>
+                                <span>Twisted Rope</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-box"></i>
+                                <span>MOQ: 100 units</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="price">From 30 ETB</span>
+                            <a href="contact.html" class="btn-primary"><i class="fas fa-paper-plane"></i> Get Quote</a>
+                        </div>
                     </div>
                 </div>
 
                 <div class="product-item">
-                    <img src="images/generated_p_bag3.png" alt="Luxury White Bag">
+                    <div class="product-image-wrapper">
+                        <img src="images/generated_p_bag3.png" alt="Luxury White Bag">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
                     <div class="product-info">
+                        <span class="product-category">Luxury Bags</span>
                         <h3>Luxury Retail Boutique Bag</h3>
                         <p class="product-desc">Premium white paper with elegant satin ribbon handles. Elevates any brand.</p>
-                        <ul class="product-specs">
-                            <li><strong>Material:</strong> 100-200gsm White Kraft</li>
-                            <li><strong>Handle:</strong> Satin/Ribbon or Cotton</li>
-                            <li><strong>MOQ:</strong> 1,000 units (custom printed)</li>
-                        </ul>
-                        <a href="contact.html" class="btn-outline">Get Quote</a>
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>100-200gsm</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-hand-paper"></i>
+                                <span>Satin Ribbon</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-box"></i>
+                                <span>MOQ: 1,000 units</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="price">From 50 ETB</span>
+                            <a href="contact.html" class="btn-primary"><i class="fas fa-paper-plane"></i> Get Quote</a>
+                        </div>
                     </div>
                 </div>
 
                 <div class="product-item">
-                    <img src="images/generated_p_bag_2_updated.png" alt="Bakery Bag">
+                    <div class="product-image-wrapper">
+                        <img src="images/generated_p_bag_2_updated.png" alt="Bakery Bag">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
                     <div class="product-info">
+                        <span class="product-category">Food Packaging</span>
                         <h3>Gourmet Bakery & Café Bag</h3>
                         <p class="product-desc">Grease-resistant, flat-bottom bags perfect for pastries and hot food items.</p>
-                        <ul class="product-specs">
-                            <li><strong>Material:</strong> Food-Safe Kraft</li>
-                            <li><strong>Handle:</strong> Flat Bottom / Pinch</li>
-                            <li><strong>MOQ:</strong> 100 units (blank)</li>
-                        </ul>
-                        <a href="contact.html" class="btn-outline">Get Quote</a>
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-utensils"></i>
+                                <span>Food-Safe</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-hand-paper"></i>
+                                <span>Flat Bottom</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-box"></i>
+                                <span>MOQ: 100 units</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="price">From 25 ETB</span>
+                            <a href="contact.html" class="btn-primary"><i class="fas fa-paper-plane"></i> Get Quote</a>
+                        </div>
                     </div>
                 </div>
 
                 <div class="product-item">
-                    <img src="images/generated_p_bag_bonus.png" alt="Hotel Bag">
+                    <div class="product-image-wrapper">
+                        <img src="images/generated_p_bag_bonus.png" alt="Hotel Bag">
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-expand"></i></button>
+                        </div>
+                    </div>
                     <div class="product-info">
+                        <span class="product-category">Hospitality</span>
                         <h3>Premium Hotel Hospitality Bag</h3>
                         <p class="product-desc">Durable, upscale bags for guest laundry services, amenities, and executive events.</p>
-                        <ul class="product-specs">
-                            <li><strong>Material:</strong> Heavy-Duty Kraft</li>
-                            <li><strong>Handle:</strong> Twisted Paper / Cotton</li>
-                            <li><strong>MOQ:</strong> 500 units (custom printed)</li>
-                        </ul>
-                        <a href="contact.html" class="btn-outline">Get Quote</a>
+                        <div class="product-specs">
+                            <div class="spec">
+                                <i class="fas fa-weight-hanging"></i>
+                                <span>Heavy-Duty</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-hand-paper"></i>
+                                <span>Cotton Handles</span>
+                            </div>
+                            <div class="spec">
+                                <i class="fas fa-box"></i>
+                                <span>MOQ: 500 units</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <span class="price">From 65 ETB</span>
+                            <a href="contact.html" class="btn-primary"><i class="fas fa-paper-plane"></i> Get Quote</a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -100,30 +182,51 @@
 
     <!-- ===== FOOTER ===== -->
     <footer>
-        <div class="container footer-grid">
-            <div class="footer-about">
-                <h3>MANOR PAPER BAGS</h3>
-                <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>MANOR <span>PAPER BAGS</span></h3>
+                    <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="services.html">Custom Printing</a></li>
+                        <li><a href="services.html">Design Consultation</a></li>
+                        <li><a href="services.html">Bulk Orders</a></li>
+                        <li><a href="services.html">Delivery Fleet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Ayat Area, Addis Ababa</li>
+                        <li><i class="fas fa-phone"></i> +251 900 65 07 00</li>
+                        <li><i class="fas fa-envelope"></i> info@manorpaperbags.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8AM - 6:30PM</li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="products.html">Products</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> in Ethiopia</p>
             </div>
-            <div class="footer-contact">
-                <h4>Contact Us</h4>
-                <p>📍 Ayat Area, Addis Ababa, Ethiopia</p>
-                <p>📞 +251 900 65 07 00</p>
-                <p>📷 Instagram: @mador_pac</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
         </div>
     </footer>
 

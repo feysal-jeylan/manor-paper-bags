@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | Manor Paper Bags</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
@@ -22,7 +23,7 @@
                     <li><a href="services.html">Services</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
-                <button class="hamburger" id="hamburger">☰</button>
+                <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
             </nav>
         </div>
     </header>
@@ -32,68 +33,179 @@
         <div class="container">
             <h1>About Manor Paper Bags</h1>
             <p>Elevating Ethiopian brands through elegant, resilient packaging</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>About</span>
+            </div>
         </div>
     </section>
 
-    <!-- ===== ABOUT CONTENT ===== -->
-    <section class="about-content">
+    <!-- ===== ABOUT INTRO ===== -->
+    <section class="about-intro">
         <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <h2>Our Mission</h2>
-                    <p>To elevate Ethiopian brands through elegant, resilient packaging while cultivating a cleaner, plastic-free future for our community.</p>
-                    
-                    <h2>Our Vision</h2>
-                    <p>To be East Africa's leading sustainable packaging partner, recognized for exceptional craftsmanship, local manufacturing excellence, and zero-compromise environmental stewardship.</p>
-                    
-                    <h2>Our Values</h2>
-                    <ul class="values-list">
-                        <li><strong>🌿 Eco-Responsibility:</strong> Preserving Ethiopia's natural beauty by utilizing strictly biodegradable and recyclable fibers.</li>
-                        <li><strong>🏆 Premium Craftsmanship:</strong> Ensuring every single bag has robust joints, precise folds, and flawless print alignment.</li>
-                        <li><strong>✨ Client Elevation:</strong> Transforming ordinary corporate utility items into powerful, passive marketing tools.</li>
-                    </ul>
+            <div class="about-intro-grid">
+                <div class="about-intro-content">
+                    <span class="section-tag">Our Story</span>
+                    <h2>Premium Packaging for <span class="highlight">Ethiopian Excellence</span></h2>
+                    <p>Manor Paper Bags is a premium, eco-friendly paper packaging manufacturer located in Addis Ababa, Ethiopia. We specialize in producing high-quality, resilient, and aesthetically elegant paper bags that help businesses transition away from plastic packaging while elevating their corporate identity.</p>
+                    <p>Our client base covers B2B wholesale buyers, including retail clothing boutiques, high-end hotels, specialty bakeries, cafés, supermarkets, and corporate event planners across Ethiopia.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">2020</span>
+                            <span class="stat-label">Founded</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Clients Served</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Bags Delivered</span>
+                        </div>
+                    </div>
                 </div>
-                <div class="about-image">
-                    <img src="images/generated_p_bag_5.png" alt="Manor Paper Bags Sustainability">
+                <div class="about-intro-image">
+                    <img src="images/generated_p_bag_4.png" alt="Manor Paper Bags">
+                    <div class="floating-badge">
+                        <i class="fas fa-star"></i>
+                        <span>Premium Quality</span>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== WHY PAPER? ===== -->
-    <section class="why-paper">
+    <!-- ===== MISSION & VISION CARDS ===== -->
+    <section class="mission-vision">
         <div class="container">
-            <h2>The "Why Paper?" Initiative</h2>
-            <p>Plastic bags (shas) pose severe hazards to Addis Ababa's drainage infrastructure and agricultural peripheries. Manor Paper Bags provides a viable, scalable alternative that decomposes naturally, creating a circular economy within Ethiopia's expanding commercial market.</p>
+            <div class="mv-grid">
+                <div class="mv-card mission">
+                    <div class="mv-icon"><i class="fas fa-bullseye"></i></div>
+                    <h3>Our Mission</h3>
+                    <p>To elevate Ethiopian brands through elegant, resilient packaging while cultivating a cleaner, plastic-free future for our community.</p>
+                </div>
+                <div class="mv-card vision">
+                    <div class="mv-icon"><i class="fas fa-eye"></i></div>
+                    <h3>Our Vision</h3>
+                    <p>To be East Africa's leading sustainable packaging partner, recognized for exceptional craftsmanship, local manufacturing excellence, and zero-compromise environmental stewardship.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== VALUES SECTION ===== -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Values</span>
+                <h2 class="section-title">What We Stand For</h2>
+                <p class="section-subtitle">The principles that guide everything we do</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-leaf"></i></div>
+                    <h3>Eco-Responsibility</h3>
+                    <p>Preserving Ethiopia's natural beauty by utilizing strictly biodegradable and recyclable fibers.</p>
+                    <span class="value-tag">Sustainability</span>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Premium Craftsmanship</h3>
+                    <p>Ensuring every single bag has robust joints, precise folds, and flawless print alignment.</p>
+                    <span class="value-tag">Quality</span>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>Client Elevation</h3>
+                    <p>Transforming ordinary corporate utility items into powerful, passive marketing tools.</p>
+                    <span class="value-tag">Excellence</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY PAPER? INITIATIVE ===== -->
+    <section class="why-paper-initiative">
+        <div class="container">
+            <div class="initiative-grid">
+                <div class="initiative-content">
+                    <span class="section-tag">Our Initiative</span>
+                    <h2>The <span class="highlight">"Why Paper?"</span> Movement</h2>
+                    <p>Plastic bags (shas) pose severe hazards to Addis Ababa's drainage infrastructure and agricultural peripheries. Manor Paper Bags provides a viable, scalable alternative that decomposes naturally, creating a circular economy within Ethiopia's expanding commercial market.</p>
+                    <div class="initiative-benefits">
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Biodegradable</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Protects Drainage Systems</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Circular Economy</span>
+                        </div>
+                        <div class="benefit">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Supports Local Agriculture</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="initiative-image">
+                    <img src="images/generated_p_bag_5.png" alt="Why Paper Initiative">
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- ===== FOOTER ===== -->
     <footer>
-        <div class="container footer-grid">
-            <div class="footer-about">
-                <h3>MANOR PAPER BAGS</h3>
-                <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h3>MANOR <span>PAPER BAGS</span></h3>
+                    <p>Premium eco-friendly paper packaging manufacturer in Addis Ababa, Ethiopia.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-services">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="services.html">Custom Printing</a></li>
+                        <li><a href="services.html">Design Consultation</a></li>
+                        <li><a href="services.html">Bulk Orders</a></li>
+                        <li><a href="services.html">Delivery Fleet</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Ayat Area, Addis Ababa</li>
+                        <li><i class="fas fa-phone"></i> +251 900 65 07 00</li>
+                        <li><i class="fas fa-envelope"></i> info@manorpaperbags.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Sat: 8AM - 6:30PM</li>
+                    </ul>
+                </div>
             </div>
-            <div class="footer-links">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="products.html">Products</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="services.html">Services</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #e74c3c;"></i> in Ethiopia</p>
             </div>
-            <div class="footer-contact">
-                <h4>Contact Us</h4>
-                <p>📍 Ayat Area, Addis Ababa, Ethiopia</p>
-                <p>📞 +251 900 65 07 00</p>
-                <p>📷 Instagram: @mador_pac</p>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Manor Paper Bags. All Rights Reserved.</p>
         </div>
     </footer>
 
